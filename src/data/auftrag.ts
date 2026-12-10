@@ -22,7 +22,7 @@ export const auftragExamples = [
 export const auftragSteps = [
   { title: 'Idee schicken', text: 'Schreib uns per Instagram oder E-Mail, welches Motiv du dir wünschst und wie das Stück aussehen soll – gern mit Foto oder Vorlage.' },
   { title: 'Preis erfahren', text: 'Je nach Aufwand sagen wir dir den Preis vorab. Du weißt also vorher, was dein Wunschstück kostet.' },
-  { title: 'Charly malt dein Stück', text: 'Dein Motiv wird von Hand auf das Stück gemalt – ganz nach deinem Wunsch.' },
+  { title: 'Charly macht dein Stück', text: 'Charly übernimmt alles: Sie malt dein Motiv von Hand, glasiert und brennt das Stück. Wie lange das dauert, hängt vom Motiv ab.' },
 ] as const;
 
 export const auftragChecklist = [
