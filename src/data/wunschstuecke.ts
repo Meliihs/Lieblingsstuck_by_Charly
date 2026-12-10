@@ -9,14 +9,14 @@ import spidermanRueck from '../assets/photos/wunsch-spiderman-tasse-rueckseite.j
 import tasseHenkel from '../assets/photos/wunsch-tasse-henkel.jpg';
 
 export const wunschExamples = [
-  { id: 'hund', src: hund, caption: 'Porträt als Schale', alt: 'Schale mit gemaltem Porträt einer französischen Bulldogge und dem Schriftzug Chérie' },
-  { id: 'totoro', src: totoro, caption: 'Schale mit Totoro und Kirschblüten', alt: 'Grüne Schale, innen bemalt mit Totoro, kleinen weißen Wesen und rosa Kirschblüten' },
-  { id: 'spiderman', src: spiderman, caption: 'Tasse in Rot und Gold', alt: 'Rote Tasse mit gelbem Henkel, bemalt mit Spider-Man und gelbem Schriftzug' },
-  { id: 'puerto-rico', src: puertoRico, caption: 'Schale voller Erinnerungen', alt: 'Helle Schale, innen bemalt mit Flagge, Sonne, Chili, Papaya, Limette, Schildkröte und Seestern' },
-  { id: 'one-piece', src: onePiece, caption: 'Teller mit Lieblingsfigur', alt: 'Teller mit gemalter Anime-Figur mit Strohhut, die Nudeln isst, und dem Spruch You will always be my One Piece' },
-  { id: 'frosch', src: frosch, caption: 'Fliese mit Frosch', alt: 'Quadratische Fliese mit einem grünen Frosch vor orangem Hintergrund' },
-  { id: 'spiderman-rueck', src: spidermanRueck, caption: 'Die Rückseite derselben Tasse', alt: 'Rückseite der roten Tasse mit schwarzem Spinnen-Symbol und dem Spruch With great power comes great responsibility' },
-  { id: 'tasse-henkel', src: tasseHenkel, caption: 'Tasse mit Schrift und bemaltem Henkel', alt: 'Cremefarbene Tasse mit schwarzer Schrift, roten Farbspritzern und einem bemalten Henkel' },
+  { id: 'hund', src: hund, alt: 'Schale mit gemaltem Porträt einer französischen Bulldogge und dem Schriftzug Chérie' },
+  { id: 'totoro', src: totoro, alt: 'Grüne Schale, innen bemalt mit Totoro, kleinen weißen Wesen und rosa Kirschblüten' },
+  { id: 'spiderman', src: spiderman, alt: 'Rote Tasse mit gelbem Henkel, bemalt mit Spider-Man und gelbem Schriftzug' },
+  { id: 'puerto-rico', src: puertoRico, alt: 'Helle Schale, innen bemalt mit Flagge, Sonne, Chili, Papaya, Limette, Schildkröte und Seestern' },
+  { id: 'one-piece', src: onePiece, alt: 'Teller mit gemalter Anime-Figur mit Strohhut, die Nudeln isst, und dem Spruch You will always be my One Piece' },
+  { id: 'frosch', src: frosch, alt: 'Quadratische Fliese mit einem grünen Frosch vor orangem Hintergrund' },
+  { id: 'spiderman-rueck', src: spidermanRueck, alt: 'Rückseite der roten Tasse mit schwarzem Spinnen-Symbol und dem Spruch With great power comes great responsibility' },
+  { id: 'tasse-henkel', src: tasseHenkel, alt: 'Cremefarbene Tasse mit schwarzer Schrift, roten Farbspritzern und einem bemalten Henkel' },
 ] as const;
 
 export const wunschSteps = [

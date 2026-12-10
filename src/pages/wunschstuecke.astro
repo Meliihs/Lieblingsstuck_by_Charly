@@ -28,10 +28,9 @@ const [hero, ...examples] = wunschExamples;
       </div>
       <div class="examples">
         {examples.map((e) => (
-          <figure class="example reveal">
+          <div class="example reveal">
             <Photo src={e.src} sizes="(min-width: 900px) 30vw, 48vw" alt={e.alt} style={`aspect-ratio:${e.src.width}/${e.src.height}`} />
-            <figcaption class="caption">{e.caption}</figcaption>
-          </figure>
+          </div>
         ))}
       </div>
     </div>
@@ -90,10 +89,14 @@ const [hero, ...examples] = wunschExamples;
 </Base>
 
 <style>
-  .examples { columns: 2; column-gap: var(--space-4); }
-  .example { break-inside: avoid; margin: 0 0 var(--space-5); display: grid; gap: var(--space-2); }
+  /* Collage: dicht gepackt, ohne Beschriftung, leicht versetzte Bilder */
+  .examples { columns: 2; column-gap: 0.75rem; }
+  .example { break-inside: avoid; margin: 0 0 0.75rem; }
+  .example :global(.photo) { box-shadow: 0 10px 24px -16px color-mix(in srgb, var(--espresso) 55%, transparent); }
+  .example:nth-child(3n + 1) :global(.photo) { transform: rotate(-1.2deg); }
+  .example:nth-child(3n + 2) :global(.photo) { transform: rotate(1deg); }
   @media (min-width: 900px) {
-    .examples { columns: 3; column-gap: clamp(1rem, 2.5vw, 2.5rem); }
-    .example { margin-bottom: clamp(1.5rem, 3vw, 2.75rem); }
+    .examples { columns: 3; column-gap: 1rem; }
+    .example { margin-bottom: 1rem; }
   }
 </style>
