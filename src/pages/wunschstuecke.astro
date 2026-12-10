@@ -4,15 +4,15 @@ import PageHero from '../components/PageHero.astro';
 import Photo from '../components/Photo.astro';
 import Button from '../components/Button.astro';
 import { site, mailto } from '../data/site';
-import { auftragChecklist, auftragExamples, auftragSteps, auftragTemplate } from '../data/auftrag';
+import { wunschChecklist, wunschExamples, wunschSteps, wunschTemplate } from '../data/wunschstuecke';
 
-const [hero, ...examples] = auftragExamples;
+const [hero, ...examples] = wunschExamples;
 ---
 <Base
-  title="Auftragsarbeiten"
+  title="Wunschstücke"
   description="Individuell bemalte Keramik nach deinem Wunsch: Ich fertige Tassen, Teller und Schalen mit deinem Motiv an. Preis vorab, Anfrage per Instagram oder E-Mail."
 >
-  <PageHero eyebrow="Auftragsarbeiten">
+  <PageHero eyebrow="Wunschstücke">
     Dein Motiv, <em>von Hand gemalt.</em>
     <Fragment slot="lead">Ich fertige Keramik auch nach deinen Wünschen an – ein Porträt deines Haustiers, deine Lieblingsfigur oder ein persönlicher Spruch. Du schickst mir deine Idee und erfährst den Preis vorab. Ich mache alles selbst, vom Malen bis zum Brennen.</Fragment>
     <div slot="actions" class="cluster reveal" style="--d:.24s"><Button href="#anfrage">Anfrage senden</Button></div>
@@ -44,7 +44,7 @@ const [hero, ...examples] = auftragExamples;
         <h2 id="ablauf-title" class="reveal">In drei Schritten zu deinem <em>Wunschstück.</em></h2>
       </div>
       <ol class="detail-list">
-        {auftragSteps.map((s, i) => (
+        {wunschSteps.map((s, i) => (
           <li class="reveal">
             <span class="detail-list__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
             <div><h3>{s.title}</h3><p>{s.text}</p></div>
@@ -68,7 +68,7 @@ const [hero, ...examples] = auftragExamples;
         </div>
         <div class="reveal">
           <h3 style="font-size:1.5rem;margin-bottom:1rem">Das hilft mir bei deiner Anfrage</h3>
-          <ul class="check-list">{auftragChecklist.map((x) => <li>{x}</li>)}</ul>
+          <ul class="check-list">{wunschChecklist.map((x) => <li>{x}</li>)}</ul>
         </div>
       </div>
     </div>
@@ -81,7 +81,7 @@ const [hero, ...examples] = auftragExamples;
         <p class="lead">Schreib mir per Instagram oder E-Mail, was du dir vorstellst. Du bekommst den Preis vorab genannt.</p>
         <div class="cluster">
           <Button href={site.social.instagram} variant="light" external>Per Instagram schreiben</Button>
-          <Button href={mailto('Anfrage Auftragsarbeit', auftragTemplate)} variant="ghost">Per E-Mail anfragen</Button>
+          <Button href={mailto('Anfrage Wunschstück', wunschTemplate)} variant="ghost">Per E-Mail anfragen</Button>
         </div>
         <p class="caption">Die E-Mail öffnet sich mit einer Vorlage in deinem Mailprogramm.</p>
       </div>

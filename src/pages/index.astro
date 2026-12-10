@@ -4,7 +4,7 @@ import Button from '../components/Button.astro';
 import Photo from '../components/Photo.astro';
 import Faq from '../components/Faq.astro';
 import Icon from '../components/Icon.astro';
-import { auftragExamples } from '../data/auftrag';
+import { wunschExamples } from '../data/wunschstuecke';
 import { hours, site } from '../data/site';
 import { prices } from '../data/pricing';
 import { homeFaq } from '../data/faq';
@@ -23,7 +23,7 @@ import froesche from '../assets/photos/illustration-froesche.jpg';
 import raum from '../assets/photos/studio-raum.jpg';
 
 const seasonal = upcomingSeasonal();
-const auftragTeaser = ['hund', 'frosch', 'spiderman'].map((id) => auftragExamples.find((e) => e.id === id)!);
+const wunschTeaser = ['hund', 'frosch', 'spiderman'].map((id) => wunschExamples.find((e) => e.id === id)!);
 const toSchema = (d: (typeof hours)[number]) =>
   d.slots.map(([opens, closes]) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: d.en, opens, closes }));
 
@@ -216,17 +216,17 @@ const localBusiness = {
     </div>
   </section>
 
-  <!-- Auftragsarbeiten -->
-  <section class="section section--dark" aria-labelledby="auftrag-title">
-    <div class="container auftrag">
+  <!-- Wunschstücke -->
+  <section class="section section--dark" aria-labelledby="wunsch-title">
+    <div class="container wunsch">
       <div class="stack" style="--stack:var(--space-5)">
-        <p class="eyebrow reveal">Auftragsarbeiten</p>
-        <h2 id="auftrag-title" class="reveal">Dein Motiv, <em>von Hand gemalt.</em></h2>
+        <p class="eyebrow reveal">Wunschstücke</p>
+        <h2 id="wunsch-title" class="reveal">Dein Motiv, <em>von Hand gemalt.</em></h2>
         <p class="lead reveal">Ich fertige Keramik auch nach deinem Wunsch an. Schick mir deine Idee und erfahre den Preis vorab.</p>
-        <div class="cluster reveal"><Button href="/auftragsarbeiten" variant="light">Beispiele ansehen</Button></div>
+        <div class="cluster reveal"><Button href="/wunschstuecke" variant="light">Beispiele ansehen</Button></div>
       </div>
-      <div class="auftrag__imgs">
-        {auftragTeaser.map((e) => (
+      <div class="wunsch__imgs">
+        {wunschTeaser.map((e) => (
           <Photo class="reveal" src={e.src} sizes="(min-width: 900px) 18vw, 30vw" alt={e.alt} style={`aspect-ratio:${e.src.width}/${e.src.height}`} />
         ))}
       </div>

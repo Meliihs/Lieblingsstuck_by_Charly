@@ -1,14 +1,14 @@
-// Auftragsarbeiten: Beispiele und Texte. Preise gibt es hier bewusst nicht – jedes Stück wird einzeln angefragt und bepreist.
-import totoro from '../assets/photos/auftrag-totoro-schale.jpg';
-import puertoRico from '../assets/photos/auftrag-puerto-rico-schale.jpg';
-import hund from '../assets/photos/auftrag-hund-schale.jpg';
-import onePiece from '../assets/photos/auftrag-onepiece-teller.jpg';
-import frosch from '../assets/photos/auftrag-frosch-fliese.jpg';
-import spiderman from '../assets/photos/auftrag-spiderman-tasse.jpg';
-import spidermanRueck from '../assets/photos/auftrag-spiderman-tasse-rueckseite.jpg';
-import wunsch from '../assets/photos/auftrag-wunsch-tasse.jpg';
+// Wunschstücke: Beispiele und Texte. Preise gibt es hier bewusst nicht – jedes Stück wird einzeln angefragt und bepreist.
+import totoro from '../assets/photos/wunsch-totoro-schale.jpg';
+import puertoRico from '../assets/photos/wunsch-puerto-rico-schale.jpg';
+import hund from '../assets/photos/wunsch-hund-schale.jpg';
+import onePiece from '../assets/photos/wunsch-onepiece-teller.jpg';
+import frosch from '../assets/photos/wunsch-frosch-fliese.jpg';
+import spiderman from '../assets/photos/wunsch-spiderman-tasse.jpg';
+import spidermanRueck from '../assets/photos/wunsch-spiderman-tasse-rueckseite.jpg';
+import tasseHenkel from '../assets/photos/wunsch-tasse-henkel.jpg';
 
-export const auftragExamples = [
+export const wunschExamples = [
   { id: 'hund', src: hund, caption: 'Porträt als Schale', alt: 'Schale mit gemaltem Porträt einer französischen Bulldogge und dem Schriftzug Chérie' },
   { id: 'totoro', src: totoro, caption: 'Schale mit Totoro und Kirschblüten', alt: 'Grüne Schale, innen bemalt mit Totoro, kleinen weißen Wesen und rosa Kirschblüten' },
   { id: 'spiderman', src: spiderman, caption: 'Tasse in Rot und Gold', alt: 'Rote Tasse mit gelbem Henkel, bemalt mit Spider-Man und gelbem Schriftzug' },
@@ -16,23 +16,23 @@ export const auftragExamples = [
   { id: 'one-piece', src: onePiece, caption: 'Teller mit Lieblingsfigur', alt: 'Teller mit gemalter Anime-Figur mit Strohhut, die Nudeln isst, und dem Spruch You will always be my One Piece' },
   { id: 'frosch', src: frosch, caption: 'Fliese mit Frosch', alt: 'Quadratische Fliese mit einem grünen Frosch vor orangem Hintergrund' },
   { id: 'spiderman-rueck', src: spidermanRueck, caption: 'Die Rückseite derselben Tasse', alt: 'Rückseite der roten Tasse mit schwarzem Spinnen-Symbol und dem Spruch With great power comes great responsibility' },
-  { id: 'wunsch', src: wunsch, caption: 'Tasse mit Schrift und bemaltem Henkel', alt: 'Cremefarbene Tasse mit schwarzer Schrift, roten Farbspritzern und einem bemalten Henkel' },
+  { id: 'tasse-henkel', src: tasseHenkel, caption: 'Tasse mit Schrift und bemaltem Henkel', alt: 'Cremefarbene Tasse mit schwarzer Schrift, roten Farbspritzern und einem bemalten Henkel' },
 ] as const;
 
-export const auftragSteps = [
+export const wunschSteps = [
   { title: 'Idee schicken', text: 'Schreib mir per Instagram oder E-Mail, welches Motiv du dir wünschst und wie das Stück aussehen soll – gern mit Foto oder Vorlage.' },
   { title: 'Preis erfahren', text: 'Je nach Aufwand sage ich dir den Preis vorab. Du weißt also vorher, was dein Wunschstück kostet.' },
   { title: 'Ich mache dein Stück', text: 'Ich übernehme alles: Ich male dein Motiv von Hand, glasiere und brenne das Stück. Wie lange das dauert, hängt vom Motiv ab.' },
 ] as const;
 
-export const auftragChecklist = [
+export const wunschChecklist = [
   'Dein Motiv oder deine Idee – gern mit Foto oder Vorlage',
   'Welches Stück es sein soll (z. B. Tasse, Teller, Schale, Fliese)',
   'Ein Text, Name oder Spruch, falls du einen möchtest',
   'Wann du das Stück ungefähr brauchst, wenn es einen Anlass gibt',
 ] as const;
 
-export const auftragTemplate = [
+export const wunschTemplate = [
   'Hallo Charly,',
   '',
   'ich möchte gern ein Stück nach meinem Wunsch anfertigen lassen.',
