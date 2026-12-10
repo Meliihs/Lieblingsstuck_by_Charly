@@ -20,9 +20,9 @@ export const auftragExamples = [
 ] as const;
 
 export const auftragSteps = [
-  { title: 'Idee schicken', text: 'Schreib uns per Instagram oder E-Mail, welches Motiv du dir wünschst und wie das Stück aussehen soll – gern mit Foto oder Vorlage.' },
-  { title: 'Preis erfahren', text: 'Je nach Aufwand sagen wir dir den Preis vorab. Du weißt also vorher, was dein Wunschstück kostet.' },
-  { title: 'Charly macht dein Stück', text: 'Charly übernimmt alles: Sie malt dein Motiv von Hand, glasiert und brennt das Stück. Wie lange das dauert, hängt vom Motiv ab.' },
+  { title: 'Idee schicken', text: 'Schreib mir per Instagram oder E-Mail, welches Motiv du dir wünschst und wie das Stück aussehen soll – gern mit Foto oder Vorlage.' },
+  { title: 'Preis erfahren', text: 'Je nach Aufwand sage ich dir den Preis vorab. Du weißt also vorher, was dein Wunschstück kostet.' },
+  { title: 'Ich mache dein Stück', text: 'Ich übernehme alles: Ich male dein Motiv von Hand, glasiere und brenne das Stück. Wie lange das dauert, hängt vom Motiv ab.' },
 ] as const;
 
 export const auftragChecklist = [
@@ -33,7 +33,7 @@ export const auftragChecklist = [
 ] as const;
 
 export const auftragTemplate = [
-  'Hallo Lieblingsstück-Team,',
+  'Hallo Charly,',
   '',
   'ich möchte gern ein Stück nach meinem Wunsch anfertigen lassen.',
   '',

@@ -10,11 +10,11 @@ const [hero, ...examples] = auftragExamples;
 ---
 <Base
   title="Auftragsarbeiten"
-  description="Individuell bemalte Keramik nach deinem Wunsch: Charly fertigt Tassen, Teller und Schalen mit deinem Motiv an. Preis vorab, Anfrage per Instagram oder E-Mail."
+  description="Individuell bemalte Keramik nach deinem Wunsch: Ich fertige Tassen, Teller und Schalen mit deinem Motiv an. Preis vorab, Anfrage per Instagram oder E-Mail."
 >
   <PageHero eyebrow="Auftragsarbeiten">
     Dein Motiv, <em>von Hand gemalt.</em>
-    <Fragment slot="lead">Charly fertigt Keramik auch nach deinen Wünschen an – ein Porträt deines Haustiers, deine Lieblingsfigur oder ein persönlicher Spruch. Du schickst uns deine Idee und erfährst den Preis vorab. Charly macht alles selbst, vom Malen bis zum Brennen.</Fragment>
+    <Fragment slot="lead">Ich fertige Keramik auch nach deinen Wünschen an – ein Porträt deines Haustiers, deine Lieblingsfigur oder ein persönlicher Spruch. Du schickst mir deine Idee und erfährst den Preis vorab. Ich mache alles selbst, vom Malen bis zum Brennen.</Fragment>
     <div slot="actions" class="cluster reveal" style="--d:.24s"><Button href="#anfrage">Anfrage senden</Button></div>
     <Photo slot="image" class="page-hero__img" src={hero.src} priority sizes="(min-width: 900px) 30vw, 90vw" alt={hero.alt} />
   </PageHero>
@@ -23,7 +23,7 @@ const [hero, ...examples] = auftragExamples;
     <div class="container">
       <div class="section-head">
         <p class="eyebrow reveal">Beispiele</p>
-        <h2 id="beispiele-title" class="reveal">Das hat Charly schon <em>gemalt.</em></h2>
+        <h2 id="beispiele-title" class="reveal">Das habe ich schon <em>gemalt.</em></h2>
         <p class="lead reveal">Jedes Stück ist ein Unikat. Diese Beispiele zeigen, was möglich ist – dein Motiv darf ganz anders aussehen.</p>
       </div>
       <div class="examples">
@@ -67,7 +67,7 @@ const [hero, ...examples] = auftragExamples;
           <div class="reveal"><span class="detail-list__num" aria-hidden="true">+</span><div><h3>Der Aufwand fürs Malen</h3><p>Je nach Motiv fällt mehr oder weniger Arbeit an – deshalb gibt es keine festen Preise.</p></div></div>
         </div>
         <div class="reveal">
-          <h3 style="font-size:1.5rem;margin-bottom:1rem">Das hilft uns bei deiner Anfrage</h3>
+          <h3 style="font-size:1.5rem;margin-bottom:1rem">Das hilft mir bei deiner Anfrage</h3>
           <ul class="check-list">{auftragChecklist.map((x) => <li>{x}</li>)}</ul>
         </div>
       </div>
@@ -76,9 +76,9 @@ const [hero, ...examples] = auftragExamples;
 
   <section class="section section--dark" id="anfrage" aria-labelledby="anfrage-title">
     <div class="container cta-simple">
-      <h2 id="anfrage-title" class="reveal">Schick uns deine <em>Idee.</em></h2>
+      <h2 id="anfrage-title" class="reveal">Schick mir deine <em>Idee.</em></h2>
       <div class="cta-simple__side reveal">
-        <p class="lead">Schreib uns per Instagram oder E-Mail, was du dir vorstellst. Du bekommst den Preis vorab genannt.</p>
+        <p class="lead">Schreib mir per Instagram oder E-Mail, was du dir vorstellst. Du bekommst den Preis vorab genannt.</p>
         <div class="cluster">
           <Button href={site.social.instagram} variant="light" external>Per Instagram schreiben</Button>
           <Button href={mailto('Anfrage Auftragsarbeit', auftragTemplate)} variant="ghost">Per E-Mail anfragen</Button>
