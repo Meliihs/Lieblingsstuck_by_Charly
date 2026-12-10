@@ -22,6 +22,7 @@ export const site = {
 export const nav = [
   { label: 'Ablauf', href: '/ablauf' },
   { label: 'Preise', href: '/preise' },
+  { label: 'Auftragsarbeiten', href: '/auftragsarbeiten' },
   { label: 'Events', href: '/events' },
   { label: 'Über uns', href: '/about' },
   { label: 'FAQ', href: '/faq' },

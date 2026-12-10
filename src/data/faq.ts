@@ -28,6 +28,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       { q: 'Was kostet das Malen und wie kann ich zahlen?', a: ['Die Preise richten sich nach dem gewählten Keramikstück. Sie beinhalten Farben, Materialien, Glasur und Brennen – es gibt keine versteckten Kosten oder Kursgebühr (außer bei Events).', 'Bar, EC-Karte, Kreditkarte oder Gutschein werden akzeptiert.'] },
       { q: 'Gibt es Gutscheine?', a: ['Ja. Individuelle Beträge sind möglich, Gutscheine sind nur vor Ort erhältlich.'] },
+      { q: 'Kann ich ein Stück nach meinem Wunsch anfertigen lassen?', a: ['Ja, Charly fertigt Keramik auch als Auftragsarbeit an. Schick uns per Instagram oder E-Mail dein Motiv oder eine Beschreibung, wie das Stück aussehen soll.', 'Der Preis setzt sich aus der Keramik und dem Aufwand fürs Malen zusammen. Jeder Preis ist individuell, du bekommst ihn vorab genannt. Beispiele und Details findest du unter „Auftragsarbeiten“.'] },
     ],
   },
   {

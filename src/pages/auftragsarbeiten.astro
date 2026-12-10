@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Photo from '../components/Photo.astro';
+import Button from '../components/Button.astro';
+import { site, mailto } from '../data/site';
+import { auftragChecklist, auftragExamples, auftragSteps, auftragTemplate } from '../data/auftrag';
+
+const [hero, ...examples] = auftragExamples;
+---
+<Base
+  title="Auftragsarbeiten"
+  description="Individuell bemalte Keramik nach deinem Wunsch: Charly fertigt Tassen, Teller und Schalen mit deinem Motiv an. Preis vorab, Anfrage per Instagram oder E-Mail."
+>
+  <PageHero eyebrow="Auftragsarbeiten">
+    Dein Motiv, <em>von Hand gemalt.</em>
+    <Fragment slot="lead">Charly fertigt Keramik auch nach deinen Wünschen an – ein Porträt deines Haustiers, deine Lieblingsfigur oder ein persönlicher Spruch. Du schickst uns deine Idee und erfährst den Preis vorab.</Fragment>
+    <div slot="actions" class="cluster reveal" style="--d:.24s"><Button href="#anfrage">Anfrage senden</Button></div>
+    <Photo slot="image" class="page-hero__img" src={hero.src} priority sizes="(min-width: 900px) 30vw, 90vw" alt={hero.alt} />
+  </PageHero>
+
+  <section class="section" aria-labelledby="beispiele-title" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Beispiele</p>
+        <h2 id="beispiele-title" class="reveal">Das hat Charly schon <em>gemalt.</em></h2>
+        <p class="lead reveal">Jedes Stück ist ein Unikat. Diese Beispiele zeigen, was möglich ist – dein Motiv darf ganz anders aussehen.</p>
+      </div>
+      <div class="examples">
+        {examples.map((e) => (
+          <figure class="example reveal">
+            <Photo src={e.src} sizes="(min-width: 900px) 30vw, 48vw" alt={e.alt} style={`aspect-ratio:${e.src.width}/${e.src.height}`} />
+            <figcaption class="caption">{e.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream" aria-labelledby="ablauf-title">
+    <div class="container split">
+      <div class="split__sticky">
+        <p class="eyebrow reveal">So geht’s</p>
+        <h2 id="ablauf-title" class="reveal">In drei Schritten zu deinem <em>Wunschstück.</em></h2>
+      </div>
+      <ol class="detail-list">
+        {auftragSteps.map((s, i) => (
+          <li class="reveal">
+            <span class="detail-list__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+            <div><h3>{s.title}</h3><p>{s.text}</p></div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="preis-title">
+    <div class="container split">
+      <div class="split__sticky">
+        <p class="eyebrow reveal">Preis</p>
+        <h2 id="preis-title" class="reveal">Wie sich der Preis <em>zusammensetzt.</em></h2>
+        <p class="muted reveal">Jeder Preis ist individuell. Du bekommst ihn vorab genannt, je nach Aufwand.</p>
+      </div>
+      <div class="stack" style="--stack:var(--space-6)">
+        <div class="detail-list">
+          <div class="reveal"><span class="detail-list__num" aria-hidden="true">+</span><div><h3>Die Keramik</h3><p>Das Stück selbst, auf das dein Motiv gemalt wird.</p></div></div>
+          <div class="reveal"><span class="detail-list__num" aria-hidden="true">+</span><div><h3>Der Aufwand fürs Malen</h3><p>Je nach Motiv fällt mehr oder weniger Arbeit an – deshalb gibt es keine festen Preise.</p></div></div>
+        </div>
+        <div class="reveal">
+          <h3 style="font-size:1.5rem;margin-bottom:1rem">Das hilft uns bei deiner Anfrage</h3>
+          <ul class="check-list">{auftragChecklist.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="anfrage" aria-labelledby="anfrage-title">
+    <div class="container cta-simple">
+      <h2 id="anfrage-title" class="reveal">Schick uns deine <em>Idee.</em></h2>
+      <div class="cta-simple__side reveal">
+        <p class="lead">Schreib uns per Instagram oder E-Mail, was du dir vorstellst. Du bekommst den Preis vorab genannt.</p>
+        <div class="cluster">
+          <Button href={site.social.instagram} variant="light" external>Per Instagram schreiben</Button>
+          <Button href={mailto('Anfrage Auftragsarbeit', auftragTemplate)} variant="ghost">Per E-Mail anfragen</Button>
+        </div>
+        <p class="caption">Die E-Mail öffnet sich mit einer Vorlage in deinem Mailprogramm.</p>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .examples { columns: 2; column-gap: var(--space-4); }
+  .example { break-inside: avoid; margin: 0 0 var(--space-5); display: grid; gap: var(--space-2); }
+  @media (min-width: 900px) {
+    .examples { columns: 3; column-gap: clamp(1rem, 2.5vw, 2.5rem); }
+    .example { margin-bottom: clamp(1.5rem, 3vw, 2.75rem); }
+  }
+</style>
